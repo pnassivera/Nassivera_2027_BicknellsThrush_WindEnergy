@@ -3,7 +3,7 @@
 # a threatened range-restricted boreal songbird: evidence for opportunities 
 # in biodiversity-informed spatial planning
 # 
-# Nassivera et al. (2026)
+# Nassivera et al. (2027)
 #
 # Objective: fully reproducible workflow for the paper titled above.
 #            
@@ -17,10 +17,12 @@
 # - constraint-space modelling and spatial budget selection
 # - iterative development scenarios and their landscape-metric impacts
 #
-# Last update: 2026-08-21
+# Last update: 2026-12-07
 ################################################################################
 
 # ---- 0) LIBRARIES ------------------------------------------------------------
+
+library(here)
 
 library(rstudioapi)
 library(sf)
@@ -53,7 +55,7 @@ library(htmlwidgets)
 
 # ---- 1) PATHS & SOME UTILITIES -----------------------------------------------
 
-root_dir <- "C:/Users/Dell/Desktop/Nassivera et al. 2026"
+root_dir <- here::here()
 
 dir_data    <- file.path(root_dir, "02_Data")
 dir_results <- file.path(root_dir, "03_Results")
@@ -81,7 +83,7 @@ if (!dir.exists(dir_data)) {
 gdb_path <- file.path(
   root_dir,
   "00_Geodatabase",
-  "Nassivera_et_al_2026.gdb"
+  "Nassivera_et_al_2027.gdb"
 )
 
 if (!dir.exists(gdb_path)) {
